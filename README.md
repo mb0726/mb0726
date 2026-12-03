@@ -16,7 +16,7 @@ An agentic chat that helps people find a houseplant that fits their life. Instea
 
 **🧩 What I built, and why:**
 
-- **Focused agent design** - ~120 plants and four purpose-built tools, deliberately bounded to balance recommendation quality, latency, and cost.
+- **Focused agent design** - ~100 plants and four purpose-built tools, deliberately bounded to balance recommendation quality, latency, and cost.
 - **Transparency by design** - visible tool activity and usage metrics, so the agent isn't a black box.
 - **Operational guardrails** - rate limits, API spend caps, and graceful failure states built into the experience.
 - **End-to-end ownership** - product definition, UX, agent behavior, guardrails, and deployment, with Claude Code supporting implementation.
